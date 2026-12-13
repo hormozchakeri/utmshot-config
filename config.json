@@ -1,0 +1,14 @@
+{
+  "freeLimit": 30,
+  "playUrl": "https://play.google.com/store/apps/details?id=com.utmshot.app",
+  "shareText": {
+    "en": "UTMShot – GPS camera for site engineers. Stamps UTM coordinates, altitude, chainage from your KMZ route, north arrow and project info on every photo.",
+    "fa": "UTMShot – دوربین GPS برای مهندسان کارگاه. مختصات UTM، ارتفاع، کیلومتراژ از فایل KMZ مسیر، جهت شمال و مشخصات پروژه را روی هر عکس درج می‌کند.",
+    "ar": "UTMShot – كاميرا GPS لمهندسي المواقع. تطبع إحداثيات UTM والارتفاع والكيلومتر من ملف KMZ للمسار واتجاه الشمال وبيانات المشروع على كل صورة.",
+    "de": "UTMShot – GPS-Kamera für Bauingenieure. Stempelt UTM-Koordinaten, Höhe, Station aus Ihrer KMZ-Trasse, Nordpfeil und Projektdaten auf jedes Foto.",
+    "fr": "UTMShot – appareil photo GPS pour ingénieurs de chantier. Incruste coordonnées UTM, altitude, PK depuis votre tracé KMZ, nord et infos projet sur chaque photo.",
+    "es": "UTMShot – cámara GPS para ingenieros de obra. Estampa coordenadas UTM, altitud, PK de tu trazado KMZ, norte y datos del proyecto en cada foto.",
+    "zh": "UTMShot – 面向工程师的 GPS 相机。在每张照片上标注 UTM 坐标、海拔、来自 KMZ 路线的里程、指北针和项目信息。",
+    "ja": "UTMShot – 現場技術者向け GPS カメラ。UTM 座標・標高・KMZ 路線からの測点・方位・工事情報を写真に記録します。"
+  }
+}
