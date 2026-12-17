@@ -10,5 +10,9 @@
     "es": "UTMShot – cámara GPS para ingenieros de obra. Estampa coordenadas UTM, altitud, PK de tu trazado KMZ, norte y datos del proyecto en cada foto.",
     "zh": "UTMShot – 面向工程师的 GPS 相机。在每张照片上标注 UTM 坐标、海拔、来自 KMZ 路线的里程、指北针和项目信息。",
     "ja": "UTMShot – 現場技術者向け GPS カメラ。UTM 座標・標高・KMZ 路線からの測点・方位・工事情報を写真に記録します。"
-  }
+  },
+  "proCodeHashes": [
+    "7a8ea33e5356888804d7ea9ac85d61775d93799cd850b05d8c625cf83fd74160"
+  ],
+  "adsEnabled": false
 }
